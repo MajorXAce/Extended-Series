@@ -121,8 +121,6 @@ nav a[aria-current] span {
   text-transform: uppercase;
 }
 
-.eyebrow .creator { text-transform: none; }
-
 .eyebrow {
   letter-spacing: 3px;
   color: var(--bright);

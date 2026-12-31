@@ -84,8 +84,8 @@
           "id": "eub-updates",
           "title": "Utility Belt updates",
           "icon": "eub.png",
-          "summary": "Choose an extra sidearm or melee weapon before dropping in.",
-          "details": "Use the Armory or drop pod to reserve one belt position while keeping your regular secondary. Leave it empty to keep both positions free for pickups. I’m also exploring how to show you the fill level of a Sample Container held by a teammate.",
+          "summary": "Bring an extra secondary weapon in a Utility Belt slot and keep your regular secondary.",
+          "details": "Choose a sidearm or melee weapon in the Armory or drop pod to carry it as a utility. Leave the selection empty to keep both belt slots free for pickups. I’m also exploring how to show you the fill level of a Sample Container held by a teammate.",
           "audience": "Players",
           "status": "Planned"
         }
