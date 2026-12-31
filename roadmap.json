@@ -1,0 +1,141 @@
+{
+  "updated": "2026-12-31",
+  "phases": [
+    {
+      "label": "Phase 01",
+      "title": "Foundation",
+      "active": true,
+      "description": "The first two mods are in testing.",
+      "items": [
+        {
+          "id": "eif",
+          "title": "Extended Inventory Framework",
+          "icon": "eif.png",
+          "summary": "A shared inventory system for mods that add equipment slots.",
+          "details": "EIF lets mod authors register extra slots without changing the size of the game’s inventory. The first release will include an example showing how to add a slot and choose what it accepts.",
+          "audience": "Modders",
+          "status": "Testing",
+          "links": {
+            "nexus": null,
+            "github": null
+          }
+        },
+        {
+          "id": "eub",
+          "title": "Extended Utility Belt",
+          "icon": "eub.png",
+          "summary": "Carry two utilities alongside your regular support weapon.",
+          "details": "Draw a utility from the equipment wheel, switch back to your support weapon or share gear through the Drop wheel. I’m testing how Sample Containers work in multiplayer and what happens when you rejoin a mission.",
+          "audience": "Players",
+          "status": "Testing",
+          "links": {
+            "nexus": null,
+            "github": null
+          }
+        }
+      ]
+    },
+    {
+      "label": "Phase 02",
+      "title": "Expansion",
+      "description": "Eight-player compatibility and Weapon Carry come first.",
+      "items": [
+        {
+          "id": "eight-player-compatibility",
+          "title": "Eight-player compatibility",
+          "icon": "team.svg",
+          "summary": "Improve startup reliability with 8PM.",
+          "details": "My first goal is to get EIF and Extended Utility Belt starting consistently alongside 8PM. Then I’ll test pickups, weapon switching and mission rejoining with other players.",
+          "audience": "Players",
+          "status": "Planned"
+        },
+        {
+          "id": "ewc",
+          "title": "Extended Weapon Carry",
+          "icon": "ewc.png",
+          "summary": "Use a second support weapon without giving up the one you’re carrying.",
+          "details": "When your support slot is full, picking up an eligible weapon puts it straight into your hands. Switch away and you drop it. I plan to enable expendable weapons by default and let players include other support weapons.",
+          "audience": "Players",
+          "status": "Planned",
+          "links": {
+            "nexus": null,
+            "github": null
+          }
+        },
+        {
+          "id": "eif-improvements",
+          "title": "Framework improvements",
+          "icon": "tool.svg",
+          "summary": "Simpler slot handling, less repeated work and clearer examples.",
+          "details": "I want mod authors to be able to check what a player is carrying and give them items through the game’s pickup system. I’ll also work to keep existing mods compatible as EIF grows.",
+          "audience": "Modders",
+          "status": "Planned"
+        },
+        {
+          "id": "ewc-dedicated-slot",
+          "title": "Dedicated support weapon slot",
+          "icon": "eat.svg",
+          "summary": "Keep a second eligible support weapon when you switch away.",
+          "details": "A later Weapon Carry update will add optional storage and host settings. I’ll also look at how stowed weapons sit alongside backpacks.",
+          "audience": "Players",
+          "status": "Planned"
+        },
+        {
+          "id": "eub-updates",
+          "title": "Utility Belt updates",
+          "icon": "eub.png",
+          "summary": "Choose an extra sidearm or melee weapon before dropping in.",
+          "details": "Use the Armory or drop pod to reserve one belt position while keeping your regular secondary. Leave it empty to keep both positions free for pickups. I’m also exploring how to show you the fill level of a Sample Container held by a teammate.",
+          "audience": "Players",
+          "status": "Planned"
+        }
+      ]
+    },
+    {
+      "label": "Phase 03",
+      "title": "More equipment",
+      "description": "Early ideas for additional gear.",
+      "items": [
+        {
+          "id": "equipment-types",
+          "title": "More equipment types",
+          "icon": "gear.svg",
+          "summary": "Explore extra throwable choices and other inventory items.",
+          "details": "I’ll investigate which items can use extra slots while keeping familiar controls and multiplayer behavior. The equipment list is still open.",
+          "audience": "Players",
+          "status": "Exploring"
+        }
+      ]
+    }
+  ],
+  "compatibility": [
+    {
+      "title": "HellForge 0.5",
+      "icon": "forge.svg",
+      "status": "Testing",
+      "summary": "The target loader for the first release of EIF and Extended Utility Belt.",
+      "details": "I’m testing standalone EIF and the version bundled with Extended Utility Belt. I’ll list the tested builds in the release notes."
+    },
+    {
+      "title": "8PM",
+      "icon": "team.svg",
+      "status": "Known issue",
+      "summary": "Extra slots can be unavailable at startup with 8PM 1.1.0 on HellForge 0.5.",
+      "details": "This can happen even in solo play. If your extra slots are missing, try disabling 8PM and restarting the game. Improving compatibility with 8PM is a priority for Phase 2."
+    },
+    {
+      "title": "Complex Operations",
+      "icon": "team.svg",
+      "status": "Limited",
+      "summary": "Some two-player tests passed with the expanded squad layout.",
+      "details": "In one test, the Samples option was disabled. I haven’t verified a full eight-player squad or the new operation with these mods."
+    },
+    {
+      "title": "Controller input",
+      "icon": "controller.svg",
+      "status": "Limited",
+      "summary": "Use Default mode for controller input in Extended Utility Belt.",
+      "details": "The dedicated keyboard binding supports Hold. A custom controller binding can close the wheel immediately, so I recommend Default mode for controllers."
+    }
+  ]
+}

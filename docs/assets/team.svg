@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 126" fill="#fff">
+  <path fill="#49adc9" d="M0 0h126v126H0z"/>
+  <path fill="#011317" d="M4.5 4.5h117v117H4.5z"/>
+  <defs>
+    <g id="helmet">
+      <path d="M-19 0V-5L-11-14H11L19-5V0H22V20L8 31H-8L-22 20V0Z"/>
+      <path fill="#011317" d="M-15 1H15V11L7 14L3 10H-3L-7 14L-15 11ZM-4 18H4V25H-4Z"/>
+    </g>
+  </defs>
+  <g fill="#49adc9">
+    <use href="#helmet" transform="translate(32 45) scale(.8)"/>
+    <use href="#helmet" transform="translate(94 45) scale(.8)"/>
+    <path d="M14 90V80L25 72H39L49 80V90ZM77 90V80L87 72H101L112 80V90Z"/>
+  </g>
+  <path fill="#011317" d="M35 56L49 40H77L91 56V85L75 99H51L35 85Z"/>
+  <use href="#helmet" transform="translate(63 60)"/>
+  <path d="M29 98H43L53 104H73L83 98H97V109H29ZM59 12H67V21H76V29H67V38H59V29H50V21H59Z"/>
+</svg>
