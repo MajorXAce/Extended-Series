@@ -95,7 +95,7 @@ function page(index) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; script-src 'self' file:; base-uri 'none'">
-  <meta name="description" content="Extended Series mods for Helldivers 2 by Majorxace. Explore the roadmap, mod directory and compatibility notes.">
+  <meta name="description" content="Extended Series mods for Helldivers 2 by MajorXAce. Explore the roadmap, mod directory and compatibility notes.">
   <title>${title} | Extended Series</title>
   <link rel="stylesheet" href="styles.css">
 ${index === 0 ? '  <script defer src="roadmap.js"></script>' : ''}
@@ -109,13 +109,13 @@ ${index === 0 ? '  <script defer src="roadmap.js"></script>' : ''}
   <nav aria-label="Main">${nav}</nav>
 </aside>
 <div class="shell"><div class="content">
-  <div class="eyebrow">Majorxace &nbsp; / &nbsp; Extended Series</div>
+  <div class="eyebrow"><span class="creator">MajorXAce</span> &nbsp; / &nbsp; Extended Series</div>
   <main>
     <div class="bar"><h1>${title}</h1>${index === 0 ? filters : ''}</div>
     ${content[index]}
   </main>
   <footer>
-    <span>Updated <time datetime="${data.updated}">${date}</time> · Independent fan project by Majorxace, developed with AI assistants.<br>Features and priorities may change during testing.</span>
+    <span>Updated <time datetime="${data.updated}">${date}</time> · Independent fan project by MajorXAce, developed with AI assistants.<br>Features and priorities may change during testing.</span>
     <a href="#top">Back to top ↑</a>
   </footer>
 </div></div>

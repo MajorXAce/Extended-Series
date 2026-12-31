@@ -1,6 +1,6 @@
 # Extended Series
 
-A public roadmap, mod directory and compatibility guide for Majorxace’s Helldivers 2 mods. Majorxace is the sole creator and uses AI assistants for development. Plans can change as testing continues.
+A public roadmap, mod directory and compatibility guide for MajorXAce’s Helldivers 2 mods. MajorXAce is the sole creator and uses AI assistants for development. Plans can change as testing continues.
 
 Open [the roadmap](docs/index.html) in a browser. The three pages also work offline. Expanding a feature uses the browser’s built-in disclosure controls. JavaScript adds audience filters.
 
