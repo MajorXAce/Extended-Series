@@ -28,32 +28,32 @@
 <button value="Players" aria-pressed="false">Players</button>
 <button value="Modders" aria-pressed="false">Modders</button>
 </div></div>
-    <section class="phase current">
+    <section class="phase">
     <div class="phasehead">
-      <div class="micro">Phase 01 &nbsp; / &nbsp; Active</div>
-      <h2>Foundation</h2><p>The first two mods are in testing.</p>
+      <div class="micro">Phase 01</div>
+      <h2>Foundation</h2><p>Both mods are available on GitHub. Extended Utility Belt includes EIF, so you only need one download if you use the belt.</p>
     </div>
     <div class="stack"><details data-audience="Modders">
     <summary>
       <span class="icon"><img src="assets/eif.png" alt=""></span>
       <span><span class="label">Extended Inventory Framework</span><span class="desc">A shared inventory system for mods that add equipment slots.</span></span>
-      <span class="tag testing">Testing</span><span class="plus" aria-hidden="true"></span>
+      <span class="tag released">Released</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">EIF lets mod authors register extra slots without changing the size of the game’s inventory. The first release will include an example showing how to add a slot and choose what it accepts.</div>
+    <div class="more">EIF lets mods add slots without resizing the game’s inventory. The V1 SDK includes a three-slot example for mod authors. Install standalone EIF if another mod needs it and you don’t use Extended Utility Belt.</div>
   </details>
 <details data-audience="Players">
     <summary>
       <span class="icon"><img src="assets/eub.png" alt=""></span>
       <span><span class="label">Extended Utility Belt</span><span class="desc">Carry two utilities alongside your regular support weapon.</span></span>
-      <span class="tag testing">Testing</span><span class="plus" aria-hidden="true"></span>
+      <span class="tag released">Released</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">Draw a utility from the equipment wheel, switch back to your support weapon or share gear through the Drop wheel. I’m testing how Sample Containers work in multiplayer and what happens when you rejoin a mission.</div>
+    <div class="more">Carry the C4 detonator and Solo Silo designator together. Hold Equip Throwable to choose a utility, Samples or your throwable. Each utility has its own entry on the Drop wheel.</div>
   </details></div>
   </section>
-<section class="phase">
+<section class="phase current">
     <div class="phasehead">
-      <div class="micro">Phase 02</div>
-      <h2>Expansion</h2><p>Early updates include 8PM compatibility, Weapon Carry and new tools for mod authors.</p>
+      <div class="micro">Phase 02 &nbsp; / &nbsp; Active</div>
+      <h2>Expansion</h2><p>First up are 8PM startup fixes, held-only Weapon Carry and wheels for other mods.</p>
     </div>
     <div class="stack"><details data-audience="Players">
     <summary>
@@ -77,7 +77,7 @@
       <span><span class="label">Framework improvements</span><span class="desc">Build your own equipment wheel and offer weapons to other mods that opt in.</span></span>
       <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">I plan to start with a four-position wheel. Your mod chooses the entries and what they do. EIF handles navigation and returns the selection. Weapon authors will also be able to offer weapons to Extended Utility Belt, Extended Weapon Carry and other participating mods. Each mod decides which weapons to accept. I also plan to simplify slot handling, improve performance and add examples for reading inventory and giving items through normal pickup while keeping existing mods working.</div>
+    <div class="more">I’m starting with a four-position wheel. Each mod chooses the entries and actions. For weapons without a dedicated Drop entry, I plan to show the held weapon’s name on the standard Support Weapon entry and drop that weapon. Mod authors will also be able to offer weapons to participating mods. I’ll keep testing existing V1 mods as I simplify slot handling and add tools for reading inventory and giving items through normal pickups.</div>
   </details>
 <details data-audience="Players">
     <summary>
@@ -93,7 +93,7 @@
       <span><span class="label">Utility Belt updates</span><span class="desc">Bring an extra secondary weapon in a Utility Belt slot and keep your regular secondary.</span></span>
       <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">Choose a sidearm or melee weapon in the Armory or drop pod to carry it as a utility. Leave the selection empty to keep both belt slots free for pickups. I’m also exploring how to show you the fill level of a Sample Container held by a teammate.</div>
+    <div class="more">I plan to extend Hide PDA to the ship. Later, I want you to be able to choose an extra sidearm or melee weapon in the Armory or drop pod, or leave both belt slots free for pickups. I’m also looking into the fill level you see when a teammate holds Samples.</div>
   </details></div>
   </section>
 <section class="phase">

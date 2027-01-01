@@ -547,7 +547,7 @@ footer a {
   display: none!important;
 }
 
-.released {
+.tested, .released {
   color: #78dcac;
 }
 

@@ -4,20 +4,19 @@
     {
       "label": "Phase 01",
       "title": "Foundation",
-      "active": true,
-      "description": "The first two mods are in testing.",
+      "description": "Both mods are available on GitHub. Extended Utility Belt includes EIF, so you only need one download if you use the belt.",
       "items": [
         {
           "id": "eif",
           "title": "Extended Inventory Framework",
           "icon": "eif.png",
           "summary": "A shared inventory system for mods that add equipment slots.",
-          "details": "EIF lets mod authors register extra slots without changing the size of the game’s inventory. The first release will include an example showing how to add a slot and choose what it accepts.",
+          "details": "EIF lets mods add slots without resizing the game’s inventory. The V1 SDK includes a three-slot example for mod authors. Install standalone EIF if another mod needs it and you don’t use Extended Utility Belt.",
           "audience": "Modders",
-          "status": "Testing",
+          "status": "Released",
           "links": {
             "nexus": null,
-            "github": null
+            "github": "https://github.com/MajorXAce/Extended-Inventory-Framework/releases/latest"
           }
         },
         {
@@ -25,12 +24,12 @@
           "title": "Extended Utility Belt",
           "icon": "eub.png",
           "summary": "Carry two utilities alongside your regular support weapon.",
-          "details": "Draw a utility from the equipment wheel, switch back to your support weapon or share gear through the Drop wheel. I’m testing how Sample Containers work in multiplayer and what happens when you rejoin a mission.",
+          "details": "Carry the C4 detonator and Solo Silo designator together. Hold Equip Throwable to choose a utility, Samples or your throwable. Each utility has its own entry on the Drop wheel.",
           "audience": "Players",
-          "status": "Testing",
+          "status": "Released",
           "links": {
             "nexus": null,
-            "github": null
+            "github": "https://github.com/MajorXAce/Extended-Utility-Belt/releases/latest"
           }
         }
       ]
@@ -38,7 +37,8 @@
     {
       "label": "Phase 02",
       "title": "Expansion",
-      "description": "Early updates include 8PM compatibility, Weapon Carry and new tools for mod authors.",
+      "active": true,
+      "description": "First up are 8PM startup fixes, held-only Weapon Carry and wheels for other mods.",
       "items": [
         {
           "id": "eight-player-compatibility",
@@ -67,7 +67,7 @@
           "title": "Framework improvements",
           "icon": "tool.svg",
           "summary": "Build your own equipment wheel and offer weapons to other mods that opt in.",
-          "details": "I plan to start with a four-position wheel. Your mod chooses the entries and what they do. EIF handles navigation and returns the selection. Weapon authors will also be able to offer weapons to Extended Utility Belt, Extended Weapon Carry and other participating mods. Each mod decides which weapons to accept. I also plan to simplify slot handling, improve performance and add examples for reading inventory and giving items through normal pickup while keeping existing mods working.",
+          "details": "I’m starting with a four-position wheel. Each mod chooses the entries and actions. For weapons without a dedicated Drop entry, I plan to show the held weapon’s name on the standard Support Weapon entry and drop that weapon. Mod authors will also be able to offer weapons to participating mods. I’ll keep testing existing V1 mods as I simplify slot handling and add tools for reading inventory and giving items through normal pickups.",
           "audience": "Modders",
           "status": "Planned"
         },
@@ -85,7 +85,7 @@
           "title": "Utility Belt updates",
           "icon": "eub.png",
           "summary": "Bring an extra secondary weapon in a Utility Belt slot and keep your regular secondary.",
-          "details": "Choose a sidearm or melee weapon in the Armory or drop pod to carry it as a utility. Leave the selection empty to keep both belt slots free for pickups. I’m also exploring how to show you the fill level of a Sample Container held by a teammate.",
+          "details": "I plan to extend Hide PDA to the ship. Later, I want you to be able to choose an extra sidearm or melee weapon in the Armory or drop pod, or leave both belt slots free for pickups. I’m also looking into the fill level you see when a teammate holds Samples.",
           "audience": "Players",
           "status": "Planned"
         }
@@ -112,9 +112,9 @@
     {
       "title": "HellForge 0.5",
       "icon": "forge.svg",
-      "status": "Testing",
-      "summary": "The target loader for the first release of EIF and Extended Utility Belt.",
-      "details": "I’m testing standalone EIF and the version bundled with Extended Utility Belt. I’ll list the tested builds in the release notes."
+      "status": "Tested",
+      "summary": "EIF 0.1.0 and Extended Utility Belt 0.9.0 were tested on game build 25480438.",
+      "details": "I tested standalone EIF, Extended Utility Belt with its built-in framework, and both mods installed together. If you use Extended Utility Belt, you can skip the standalone EIF download."
     },
     {
       "title": "8PM",
@@ -131,11 +131,18 @@
       "details": "In one test, the Samples option was disabled. I haven’t verified a full eight-player squad or the new operation with these mods."
     },
     {
-      "title": "Controller input",
+      "title": "Utility Belt controls",
       "icon": "controller.svg",
       "status": "Limited",
-      "summary": "Use Default mode for controller input in Extended Utility Belt.",
-      "details": "The dedicated keyboard binding supports Hold. A custom controller binding can close the wheel immediately, so I recommend Default mode for controllers."
+      "summary": "Use Default on controller. On keyboard, the Dedicated wheel requires Hold.",
+      "details": "In Dedicated mode, set OPEN UTILITY BELT WHEEL to Hold. Long Press is currently unsupported for this binding. With VPM 0.2.1, both direct utility shortcuts still work. A custom controller binding can close the wheel immediately."
+    },
+    {
+      "title": "Other inventory mods",
+      "icon": "gear.svg",
+      "status": "Limited",
+      "summary": "Use one belt mod at a time. Other mods can change which slot receives a weapon.",
+      "details": "I recommend disabling Electrodasher’s Utility Belt and other mods that redirect the same pickups. Mods that place a weapon directly into the support slot can bypass Extended Utility Belt’s pickup handling, even for a supported weapon."
     }
   ]
 }

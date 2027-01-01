@@ -8,7 +8,7 @@ const check = process.argv.includes('--check');
 const pages = ['Roadmap', 'Mods', 'Compatibility'];
 const files = ['index.html', 'mods.html', 'compatibility.html'];
 const audiences = ['All', 'Players', 'Modders'];
-const statuses = ['Testing', 'Planned', 'Exploring', 'Known issue', 'Limited', 'Released'];
+const statuses = ['Testing', 'Tested', 'Planned', 'Exploring', 'Known issue', 'Limited', 'Released'];
 
 function text(value) {
   assert(typeof value === 'string' && value.trim(), 'Expected non-empty text');
@@ -75,7 +75,7 @@ for (const {id, title} of features) {
 const mods = features.filter(item => item.links);
 const content = [
   data.phases.map(phase).join('\n'),
-  `<p class="note">Select a mod for details. Download and source links appear here as each project goes public.</p>
+  `<p class="note">Select a mod for downloads and source code. Extended Utility Belt already includes EIF.</p>
    <div class="stack">${mods.map(item => card(item, true)).join('\n')}</div>`,
   `<p class="note">Testing notes for Extended Inventory Framework and Extended Utility Belt. Select a row for details.</p>
    <div class="stack">${data.compatibility.map(item => card(item)).join('\n')}</div>`
