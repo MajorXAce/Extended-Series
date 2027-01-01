@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "phases": [
     {
       "label": "Phase 01",
@@ -38,54 +38,63 @@
       "label": "Phase 02",
       "title": "Expansion",
       "active": true,
-      "description": "First up are 8PM startup fixes, held-only Weapon Carry and wheels for other mods.",
+      "description": "The next update brings held-only Weapon Carry, fixes and better 8PM support. Wheels for other mods come after that.",
       "items": [
-        {
-          "id": "eight-player-compatibility",
-          "title": "Eight-player compatibility",
-          "icon": "team.svg",
-          "summary": "Improve startup reliability with 8PM.",
-          "details": "My first goal is to get EIF and Extended Utility Belt starting consistently alongside 8PM. Then I’ll test pickups, weapon switching and mission rejoining with other players.",
-          "audience": "Players",
-          "status": "Planned"
-        },
         {
           "id": "ewc",
           "title": "Extended Weapon Carry",
           "icon": "ewc.png",
           "summary": "Use a second support weapon without giving up the one you’re carrying.",
-          "details": "When your support slot is full, picking up an eligible weapon puts it straight into your hands. Switch away and you drop it. I plan to enable expendable weapons by default and let players include other support weapons.",
+          "details": "When your support slot is full, picking up an eligible weapon puts it straight into your hands. It works like carrying a mission item: take out another weapon or a grenade and you drop it. You can still use stims, but stratagem balls are blocked while you hold it. Choose between all expendable weapons, which is the default, all support weapons, or none. I’m testing early builds now. It will need the next EIF or Extended Utility Belt update.",
           "audience": "Players",
-          "status": "Planned",
+          "status": "Testing",
           "links": {
             "nexus": null,
             "github": null
           }
         },
         {
+          "id": "eif-fixes",
+          "title": "Framework fixes",
+          "icon": "eif.png",
+          "summary": "Fixes for every mod that uses EIF, including Extended Utility Belt.",
+          "details": "In the next update, stowed gear no longer blocks your view through a scope, and weapons from other mods’ slots can be dropped from the standard Drop wheel. Extended Utility Belt includes EIF, so updating it will bring these fixes too.",
+          "audience": "Players",
+          "status": "Testing"
+        },
+        {
           "id": "eif-improvements",
           "title": "Framework improvements",
           "icon": "tool.svg",
-          "summary": "Build your own equipment wheel and offer weapons to other mods that opt in.",
-          "details": "I’m starting with a four-position wheel. Each mod chooses the entries and actions. For weapons without a dedicated Drop entry, I plan to show the held weapon’s name on the standard Support Weapon entry and drop that weapon. Mod authors will also be able to offer weapons to participating mods. I’ll keep testing existing V1 mods as I simplify slot handling and add tools for reading inventory and giving items through normal pickups.",
+          "summary": "Keep each mod’s slots separate, then let mods build their own equipment wheel.",
+          "details": "In the next update, one mod’s slots will no longer change where another mod’s weapons sit on your body or which weapon gets replaced. Existing V1 mods should keep working without changes, and I’ll test that before release. After that, I’m starting on a four-position wheel where each mod chooses the entries and actions. Mod authors will later be able to choose body positions, offer weapons to participating mods, read the inventory and give items through normal pickups.",
           "audience": "Modders",
-          "status": "Planned"
-        },
-        {
-          "id": "ewc-dedicated-slot",
-          "title": "Dedicated support weapon slot",
-          "icon": "eat.svg",
-          "summary": "Keep a second eligible support weapon when you switch away.",
-          "details": "A later Weapon Carry update will add optional storage and host settings. I’ll also look at how stowed weapons sit alongside backpacks.",
-          "audience": "Players",
           "status": "Planned"
         },
         {
           "id": "eub-updates",
           "title": "Utility Belt updates",
           "icon": "eub.png",
-          "summary": "Bring an extra secondary weapon in a Utility Belt slot and keep your regular secondary.",
-          "details": "I plan to extend Hide PDA to the ship. Later, I want you to be able to choose an extra sidearm or melee weapon in the Armory or drop pod, or leave both belt slots free for pickups. I’m also looking into the fill level you see when a teammate holds Samples.",
+          "summary": "A better Hide PDA option, then an extra secondary weapon in a Utility Belt slot.",
+          "details": "In the next update, Hide PDA also works aboard the ship. Later, I want you to be able to choose an extra sidearm or melee weapon in the Armory or drop pod, or leave both belt slots free for pickups. That will be off by default, and the host will decide whether the squad can use it. I’m also looking into the fill level you see when a teammate holds Samples.",
+          "audience": "Players",
+          "status": "Testing"
+        },
+        {
+          "id": "eight-player-compatibility",
+          "title": "Eight-player compatibility",
+          "icon": "team.svg",
+          "summary": "Improve startup reliability with 8PM.",
+          "details": "EIF and Extended Utility Belt now start alongside 8PM in my private solo test. I’m working on throwing Samples next. After that I’ll test pickups, weapon switching and rejoining with other players. The released versions still have the startup issue.",
+          "audience": "Players",
+          "status": "Testing"
+        },
+        {
+          "id": "ewc-dedicated-slot",
+          "title": "Dedicated support weapon slot",
+          "icon": "eat.svg",
+          "summary": "Keep a second eligible support weapon when you switch away.",
+          "details": "A later Weapon Carry update will add optional storage. It will be off by default, and the host will decide whether the squad can use it. I’ll also look at how stowed weapons sit alongside backpacks.",
           "audience": "Players",
           "status": "Planned"
         }

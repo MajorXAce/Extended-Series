@@ -53,31 +53,47 @@
 <section class="phase current">
     <div class="phasehead">
       <div class="micro">Phase 02 &nbsp; / &nbsp; Active</div>
-      <h2>Expansion</h2><p>First up are 8PM startup fixes, held-only Weapon Carry and wheels for other mods.</p>
+      <h2>Expansion</h2><p>The next update brings held-only Weapon Carry, fixes and better 8PM support. Wheels for other mods come after that.</p>
     </div>
     <div class="stack"><details data-audience="Players">
     <summary>
-      <span class="icon"><img src="assets/team.svg" alt=""></span>
-      <span><span class="label">Eight-player compatibility</span><span class="desc">Improve startup reliability with 8PM.</span></span>
-      <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
+      <span class="icon"><img src="assets/ewc.png" alt=""></span>
+      <span><span class="label">Extended Weapon Carry</span><span class="desc">Use a second support weapon without giving up the one you’re carrying.</span></span>
+      <span class="tag testing">Testing</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">My first goal is to get EIF and Extended Utility Belt starting consistently alongside 8PM. Then I’ll test pickups, weapon switching and mission rejoining with other players.</div>
+    <div class="more">When your support slot is full, picking up an eligible weapon puts it straight into your hands. It works like carrying a mission item: take out another weapon or a grenade and you drop it. You can still use stims, but stratagem balls are blocked while you hold it. Choose between all expendable weapons, which is the default, all support weapons, or none. I’m testing early builds now. It will need the next EIF or Extended Utility Belt update.</div>
   </details>
 <details data-audience="Players">
     <summary>
-      <span class="icon"><img src="assets/ewc.png" alt=""></span>
-      <span><span class="label">Extended Weapon Carry</span><span class="desc">Use a second support weapon without giving up the one you’re carrying.</span></span>
-      <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
+      <span class="icon"><img src="assets/eif.png" alt=""></span>
+      <span><span class="label">Framework fixes</span><span class="desc">Fixes for every mod that uses EIF, including Extended Utility Belt.</span></span>
+      <span class="tag testing">Testing</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">When your support slot is full, picking up an eligible weapon puts it straight into your hands. Switch away and you drop it. I plan to enable expendable weapons by default and let players include other support weapons.</div>
+    <div class="more">In the next update, stowed gear no longer blocks your view through a scope, and weapons from other mods’ slots can be dropped from the standard Drop wheel. Extended Utility Belt includes EIF, so updating it will bring these fixes too.</div>
   </details>
 <details data-audience="Modders">
     <summary>
       <span class="icon"><img src="assets/tool.svg" alt=""></span>
-      <span><span class="label">Framework improvements</span><span class="desc">Build your own equipment wheel and offer weapons to other mods that opt in.</span></span>
+      <span><span class="label">Framework improvements</span><span class="desc">Keep each mod’s slots separate, then let mods build their own equipment wheel.</span></span>
       <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">I’m starting with a four-position wheel. Each mod chooses the entries and actions. For weapons without a dedicated Drop entry, I plan to show the held weapon’s name on the standard Support Weapon entry and drop that weapon. Mod authors will also be able to offer weapons to participating mods. I’ll keep testing existing V1 mods as I simplify slot handling and add tools for reading inventory and giving items through normal pickups.</div>
+    <div class="more">In the next update, one mod’s slots will no longer change where another mod’s weapons sit on your body or which weapon gets replaced. Existing V1 mods should keep working without changes, and I’ll test that before release. After that, I’m starting on a four-position wheel where each mod chooses the entries and actions. Mod authors will later be able to choose body positions, offer weapons to participating mods, read the inventory and give items through normal pickups.</div>
+  </details>
+<details data-audience="Players">
+    <summary>
+      <span class="icon"><img src="assets/eub.png" alt=""></span>
+      <span><span class="label">Utility Belt updates</span><span class="desc">A better Hide PDA option, then an extra secondary weapon in a Utility Belt slot.</span></span>
+      <span class="tag testing">Testing</span><span class="plus" aria-hidden="true"></span>
+    </summary>
+    <div class="more">In the next update, Hide PDA also works aboard the ship. Later, I want you to be able to choose an extra sidearm or melee weapon in the Armory or drop pod, or leave both belt slots free for pickups. That will be off by default, and the host will decide whether the squad can use it. I’m also looking into the fill level you see when a teammate holds Samples.</div>
+  </details>
+<details data-audience="Players">
+    <summary>
+      <span class="icon"><img src="assets/team.svg" alt=""></span>
+      <span><span class="label">Eight-player compatibility</span><span class="desc">Improve startup reliability with 8PM.</span></span>
+      <span class="tag testing">Testing</span><span class="plus" aria-hidden="true"></span>
+    </summary>
+    <div class="more">EIF and Extended Utility Belt now start alongside 8PM in my private solo test. I’m working on throwing Samples next. After that I’ll test pickups, weapon switching and rejoining with other players. The released versions still have the startup issue.</div>
   </details>
 <details data-audience="Players">
     <summary>
@@ -85,15 +101,7 @@
       <span><span class="label">Dedicated support weapon slot</span><span class="desc">Keep a second eligible support weapon when you switch away.</span></span>
       <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
     </summary>
-    <div class="more">A later Weapon Carry update will add optional storage and host settings. I’ll also look at how stowed weapons sit alongside backpacks.</div>
-  </details>
-<details data-audience="Players">
-    <summary>
-      <span class="icon"><img src="assets/eub.png" alt=""></span>
-      <span><span class="label">Utility Belt updates</span><span class="desc">Bring an extra secondary weapon in a Utility Belt slot and keep your regular secondary.</span></span>
-      <span class="tag planned">Planned</span><span class="plus" aria-hidden="true"></span>
-    </summary>
-    <div class="more">I plan to extend Hide PDA to the ship. Later, I want you to be able to choose an extra sidearm or melee weapon in the Armory or drop pod, or leave both belt slots free for pickups. I’m also looking into the fill level you see when a teammate holds Samples.</div>
+    <div class="more">A later Weapon Carry update will add optional storage. It will be off by default, and the host will decide whether the squad can use it. I’ll also look at how stowed weapons sit alongside backpacks.</div>
   </details></div>
   </section>
 <section class="phase">
@@ -112,7 +120,7 @@
   </section>
   </main>
   <footer>
-    <span>Updated <time datetime="2026-12-31">31 Dec 2026</time> · Independent fan project by MajorXAce, developed with AI assistants.<br>Features and priorities may change during testing.</span>
+    <span>Updated <time datetime="2027-01-01">1 Jan 2027</time> · Independent fan project by MajorXAce, developed with AI assistants.<br>Features and priorities may change during testing.</span>
     <a href="#top">Back to top ↑</a>
   </footer>
 </div></div>
